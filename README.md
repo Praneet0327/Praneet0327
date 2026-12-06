@@ -1,4 +1,4 @@
-<img src="./dossier.svg" width="100%" alt="Personnel file — Praneet Singh, ML Engineer · Computer Vision · Edge AI"/>
+<img src="./personnel.svg" width="100%" alt="Personnel file — Praneet Singh, ML Engineer · Computer Vision · Edge AI"/>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/praneet-ml-ai"><img src="https://img.shields.io/badge/LINKEDIN-praneet--ml--ai-10150c?style=for-the-badge&logo=linkedin&logoColor=ffb000&labelColor=2e3519"/></a>
@@ -7,11 +7,14 @@
 
 ### `01` &nbsp;SERVICE RECORD
 
-I'm an ML engineer working on **computer vision under hard field conditions**. That includes registering lunar orbiter imagery under grazing sunlight, running models on microcontrollers with only kilobytes of memory, and building LLM systems for real users. I'm currently doing an M.Tech in AI & ML at Amity University, after a B.Tech in AI & ML (CGPA 9.32). I'm open to research collaborations and open-source ML work.
+I'm an ML engineer working on **computer vision under hard field conditions**. That includes registering lunar orbiter imagery under grazing sunlight and running speech models on microcontrollers with only kilobytes of memory. I'm currently doing an M.Tech in AI & ML at Amity University, after a B.Tech in AI & ML (CGPA 9.32). I'm open to research collaborations and open-source ML work.
 
 ### `02` &nbsp;OPERATIONS
 
-<img src="./operations.svg" width="100%" alt="OP-01 Panjika: lunar multi-modal co-registration, 0.518 px median RMSE · OP-02 MoonX: sub-pixel OHRC co-registration, 0.0759 m geodetic precision · OP-03 ChotiVaani: on-device wake-word on ESP32, 94.8% accuracy in 67.5 KB · OP-04 Beyond Templates: context-aware LLM email assistant"/>
+<p>
+<a href="https://github.com/Praneet0327/Panjika"><img src="./op-panjika.svg" width="49%" alt="OP-01 Panjika: lunar multi-modal co-registration across Chandrayaan-2, LRO and SELENE, 0.518 px median RMSE, 96.7% peak inlier ratio"/></a>
+<img src="./op-chotivaani.svg" width="49%" alt="OP-02 ChotiVaani: offline wake-word and speaker verification on ESP32, 94.8% keyword accuracy in a 67.5 KB INT8 model"/>
+</p>
 
 ### `03` &nbsp;COMMENDATIONS
 
@@ -38,5 +41,9 @@ I'm an ML engineer working on **computer vision under hard field conditions**. T
 <img src="https://img.shields.io/badge/MySQL-10150c?style=flat-square&logo=mysql&logoColor=ffb000"/>
 <img src="https://img.shields.io/badge/Git-10150c?style=flat-square&logo=git&logoColor=ffb000"/>
 </p>
+
+### `05` &nbsp;FIELD ACTIVITY
+
+<img src="./strike.svg" width="100%" alt="Contribution strike: an animated turret targets and destroys each active day on the contribution graph"/>
 
 <p align="center"><sub><code>END OF FILE · PS-0327</code></sub></p>
