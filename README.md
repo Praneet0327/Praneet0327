@@ -1,4 +1,4 @@
-<img src="./header.svg" width="100%" alt="Personnel file — Praneet Singh, ML Engineer · Computer Vision · Edge AI"/>
+<img src="./dossier.svg" width="100%" alt="Personnel file — Praneet Singh, ML Engineer · Computer Vision · Edge AI"/>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/praneet-ml-ai"><img src="https://img.shields.io/badge/LINKEDIN-praneet--ml--ai-10150c?style=for-the-badge&logo=linkedin&logoColor=ffb000&labelColor=2e3519"/></a>
