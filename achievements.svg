@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210">
+<rect width="1200" height="210" rx="18" fill="#03050c"/>
+
+<g>
+<rect x="15" y="15" width="220" height="180" rx="14" fill="#f5b83d" fill-opacity="0.04" stroke="#f5b83d" stroke-opacity="0.35" stroke-width="1"/>
+<text x="125.0" y="98" text-anchor="middle" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="46" fill="#f5b83d">#1</text>
+<text x="125.0" y="126" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="13" fill="#e8f1ff">of 200+ teams</text>
+<text x="125.0" y="160" text-anchor="middle" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#7d8bb0">SIH 2026 · internal round</text>
+</g><g>
+<rect x="250" y="15" width="220" height="180" rx="14" fill="#7df9ff" fill-opacity="0.04" stroke="#7df9ff" stroke-opacity="0.35" stroke-width="1"/>
+<text x="360.0" y="98" text-anchor="middle" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="46" fill="#7df9ff">#502</text>
+<text x="360.0" y="126" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="13" fill="#e8f1ff">international</text>
+<text x="360.0" y="160" text-anchor="middle" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#7d8bb0">Maths Olympiad · Class 12</text>
+</g><g>
+<rect x="485" y="15" width="220" height="180" rx="14" fill="#4cc9ff" fill-opacity="0.04" stroke="#4cc9ff" stroke-opacity="0.35" stroke-width="1"/>
+<text x="595.0" y="98" text-anchor="middle" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="46" fill="#4cc9ff">9.32</text>
+<text x="595.0" y="126" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="13" fill="#e8f1ff">/ 10 CGPA</text>
+<text x="595.0" y="160" text-anchor="middle" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#7d8bb0">B.Tech AI &amp; ML</text>
+</g><g>
+<rect x="720" y="15" width="220" height="180" rx="14" fill="#8b5cf6" fill-opacity="0.04" stroke="#8b5cf6" stroke-opacity="0.35" stroke-width="1"/>
+<text x="830.0" y="98" text-anchor="middle" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="46" fill="#8b5cf6">IBM</text>
+<text x="830.0" y="126" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="13" fill="#e8f1ff">certified</text>
+<text x="830.0" y="160" text-anchor="middle" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#7d8bb0">AI Analyst</text>
+</g><g>
+<rect x="955" y="15" width="220" height="180" rx="14" fill="#7df9ff" fill-opacity="0.04" stroke="#7df9ff" stroke-opacity="0.35" stroke-width="1"/>
+<text x="1065.0" y="98" text-anchor="middle" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="46" fill="#7df9ff">SSoC</text>
+<text x="1065.0" y="126" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="13" fill="#e8f1ff">contributor</text>
+<text x="1065.0" y="160" text-anchor="middle" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#7d8bb0">NLP &amp; Deep Learning</text>
+</g>
+</svg>

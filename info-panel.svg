@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<defs><linearGradient id="bg2" x1="0" x2="1"><stop offset="0" stop-color="#0a1030"/><stop offset="1" stop-color="#03050c"/></linearGradient></defs>
+<rect width="1200" height="300" rx="18" fill="url(#bg2)"/>
+<circle cx="555.6" cy="112.0" r="0.7" fill="#fff" opacity="0.37"/>
+<circle cx="406.0" cy="139.1" r="1.4" fill="#fff" opacity="0.30"/>
+<circle cx="740.0" cy="12.3" r="1.1" fill="#fff" opacity="0.36"/>
+<circle cx="1141.5" cy="126.8" r="0.7" fill="#fff" opacity="0.40"><animate attributeName="opacity" values="0.40;0.1;0.40" dur="4.3s" begin="4.6s" repeatCount="indefinite"/></circle>
+<circle cx="708.5" cy="232.3" r="1.1" fill="#fff" opacity="0.76"/>
+<circle cx="1102.7" cy="61.5" r="0.7" fill="#fff" opacity="0.72"/>
+<circle cx="105.3" cy="80.0" r="0.7" fill="#fff" opacity="0.51"><animate attributeName="opacity" values="0.51;0.1;0.51" dur="2.7s" begin="3.5s" repeatCount="indefinite"/></circle>
+<circle cx="6.3" cy="123.4" r="1.1" fill="#fff" opacity="0.80"><animate attributeName="opacity" values="0.80;0.1;0.80" dur="3.3s" begin="3.7s" repeatCount="indefinite"/></circle>
+<circle cx="1020.9" cy="289.2" r="0.5" fill="#fff" opacity="0.33"/>
+<circle cx="1074.4" cy="60.9" r="0.5" fill="#fff" opacity="0.83"><animate attributeName="opacity" values="0.83;0.1;0.83" dur="5.7s" begin="2.5s" repeatCount="indefinite"/></circle>
+<circle cx="687.6" cy="161.3" r="0.7" fill="#fff" opacity="0.52"/>
+<circle cx="766.5" cy="28.0" r="1.4" fill="#fff" opacity="0.34"/>
+<circle cx="863.6" cy="12.4" r="0.9" fill="#fff" opacity="0.61"/>
+<circle cx="179.2" cy="80.5" r="1.4" fill="#fff" opacity="0.90"><animate attributeName="opacity" values="0.90;0.1;0.90" dur="5.0s" begin="4.8s" repeatCount="indefinite"/></circle>
+<circle cx="284.1" cy="183.3" r="0.5" fill="#fff" opacity="0.73"/>
+<circle cx="626.5" cy="169.6" r="0.5" fill="#fff" opacity="0.81"><animate attributeName="opacity" values="0.81;0.1;0.81" dur="5.6s" begin="1.8s" repeatCount="indefinite"/></circle>
+<circle cx="252.0" cy="59.6" r="1.4" fill="#fff" opacity="0.73"/>
+<circle cx="729.3" cy="0.2" r="0.5" fill="#fff" opacity="0.39"/>
+<circle cx="389.7" cy="26.6" r="0.9" fill="#fff" opacity="0.32"/>
+<circle cx="30.5" cy="234.2" r="1.1" fill="#fff" opacity="0.57"/>
+<circle cx="297.9" cy="221.3" r="1.1" fill="#fff" opacity="0.67"><animate attributeName="opacity" values="0.67;0.1;0.67" dur="5.2s" begin="2.5s" repeatCount="indefinite"/></circle>
+<circle cx="1147.0" cy="168.1" r="0.7" fill="#fff" opacity="0.68"><animate attributeName="opacity" values="0.68;0.1;0.68" dur="5.5s" begin="1.3s" repeatCount="indefinite"/></circle>
+<circle cx="60.6" cy="292.6" r="0.7" fill="#fff" opacity="0.42"><animate attributeName="opacity" values="0.42;0.1;0.42" dur="2.9s" begin="0.7s" repeatCount="indefinite"/></circle>
+<circle cx="58.6" cy="135.1" r="1.1" fill="#fff" opacity="0.44"><animate attributeName="opacity" values="0.44;0.1;0.44" dur="5.3s" begin="1.4s" repeatCount="indefinite"/></circle>
+<circle cx="577.1" cy="83.3" r="0.5" fill="#fff" opacity="0.74"><animate attributeName="opacity" values="0.74;0.1;0.74" dur="2.9s" begin="2.1s" repeatCount="indefinite"/></circle>
+<circle cx="171.0" cy="168.6" r="1.1" fill="#fff" opacity="0.63"/>
+<circle cx="795.8" cy="82.2" r="1.4" fill="#fff" opacity="0.82"/>
+<circle cx="119.1" cy="14.5" r="1.4" fill="#fff" opacity="0.33"/>
+<circle cx="984.5" cy="48.7" r="0.7" fill="#fff" opacity="0.81"><animate attributeName="opacity" values="0.81;0.1;0.81" dur="4.2s" begin="3.0s" repeatCount="indefinite"/></circle>
+<circle cx="654.6" cy="25.0" r="1.4" fill="#fff" opacity="0.56"/>
+<circle cx="642.5" cy="282.4" r="0.5" fill="#fff" opacity="0.63"/>
+<circle cx="522.9" cy="92.6" r="1.4" fill="#fff" opacity="0.60"/>
+<circle cx="78.7" cy="192.8" r="1.4" fill="#fff" opacity="0.87"><animate attributeName="opacity" values="0.87;0.1;0.87" dur="3.3s" begin="0.7s" repeatCount="indefinite"/></circle>
+<circle cx="119.5" cy="147.5" r="0.5" fill="#fff" opacity="0.57"/>
+<circle cx="63.5" cy="180.9" r="0.9" fill="#fff" opacity="0.41"/>
+<rect x="1" y="1" width="1198" height="298" rx="18" fill="none" stroke="#4cc9ff" stroke-opacity="0.25" stroke-width="1.5"/>
+<line x1="600" y1="50" x2="600" y2="250" stroke="#4cc9ff" stroke-opacity="0.2"/>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.20s" dur="0.6s" fill="freeze"/><rect x="60" y="60" width="3" height="46" fill="#f5b83d" opacity="0.8"/><text x="80" y="78" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12" fill="#7d8bb0" letter-spacing="3">FOCUS</text><text x="80" y="102" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="600" fill="#e8f1ff">Computer vision · Edge AI · Lunar imaging</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.35s" dur="0.6s" fill="freeze"/><rect x="60" y="134" width="3" height="46" fill="#4cc9ff" opacity="0.8"/><text x="80" y="152" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12" fill="#7d8bb0" letter-spacing="3">CURRENTLY</text><text x="80" y="176" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="600" fill="#e8f1ff">M.Tech AI &amp; ML, Amity University</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.50s" dur="0.6s" fill="freeze"/><rect x="60" y="208" width="3" height="46" fill="#4cc9ff" opacity="0.8"/><text x="80" y="226" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12" fill="#7d8bb0" letter-spacing="3">BUILDING</text><text x="80" y="250" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="600" fill="#e8f1ff">MoonX: sub-pixel lunar co-registration</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.65s" dur="0.6s" fill="freeze"/><rect x="630" y="60" width="3" height="46" fill="#f5b83d" opacity="0.8"/><text x="650" y="78" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12" fill="#7d8bb0" letter-spacing="3">STACK</text><text x="650" y="102" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="600" fill="#e8f1ff">PyTorch · TensorFlow · OpenCV · CUDA</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.80s" dur="0.6s" fill="freeze"/><rect x="630" y="134" width="3" height="46" fill="#4cc9ff" opacity="0.8"/><text x="650" y="152" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12" fill="#7d8bb0" letter-spacing="3">COMPUTE</text><text x="650" y="176" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="600" fill="#e8f1ff">NVIDIA DGX A100</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.95s" dur="0.6s" fill="freeze"/><rect x="630" y="208" width="3" height="46" fill="#4cc9ff" opacity="0.8"/><text x="650" y="226" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12" fill="#7d8bb0" letter-spacing="3">OPEN TO</text><text x="650" y="250" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="600" fill="#e8f1ff">Open-source ML · GSoC 2027 · Research</text></g>
+</svg>
