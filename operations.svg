@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="654" viewBox="0 0 1200 654">
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0 H0 V24" fill="none" stroke="#6b7a3a" stroke-width="0.6" opacity="0.07"/></pattern><filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+<feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<g>
+<rect x="0" y="0" width="585" height="312" fill="#10150c" stroke="#6b7a3a" stroke-width="1"/>
+<rect x="0" y="0" width="585" height="4" fill="#ffb000" opacity="0.85"/>
+<rect x="0" y="0" width="585" height="312" fill="url(#grid)"/>
+<text x="28" y="42" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12" fill="#8a8f72" letter-spacing="3">OP-01</text>
+<rect x="451" y="26" width="106" height="24" fill="none" stroke="#ffb000" stroke-width="1.2"/>
+<circle cx="464" cy="38" r="3.5" fill="#ffb000" filter="url(#glow)"><animate attributeName="opacity" values="1;0.25;1" dur="0s" repeatCount="indefinite"/></circle>
+<text x="475" y="43" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-weight="700" font-size="12" fill="#ffb000" letter-spacing="2">COMPLETE</text>
+<text x="26" y="84" font-family="'Bahnschrift','Barlow Condensed','Roboto Condensed','Arial Narrow','Segoe UI',Arial,sans-serif" font-weight="700" font-size="34" fill="#d8d2b4" letter-spacing="3">PANJIKA</text>
+<text x="28" y="108" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" fill="#ffb000">Lunar multi-modal image co-registration · ISRO PS 26166</text>
+<text x="28" y="136" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="11" fill="#8a8f72" letter-spacing="3">OBJECTIVE</text>
+<text x="28" y="157" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#b9b49a">Align Chandrayaan-2, NASA LRO and JAXA SELENE imagery</text>
+<text x="28" y="177" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#b9b49a">under polar grazing sunlight (2°–7°).</text>
+<line x1="28" y1="192" x2="557" y2="192" stroke="#6b7a3a" stroke-width="0.6" stroke-dasharray="2 4" opacity="0.8"/>
+<text x="28" y="232" font-family="'Bahnschrift','Barlow Condensed','Roboto Condensed','Arial Narrow','Segoe UI',Arial,sans-serif" font-weight="700" font-size="34" fill="#d8d2b4">0.518 px</text><text x="28" y="252" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="11.5" fill="#8a8f72">median held-out RMSE (2.62 m)</text><text x="298" y="232" font-family="'Bahnschrift','Barlow Condensed','Roboto Condensed','Arial Narrow','Segoe UI',Arial,sans-serif" font-weight="700" font-size="34" fill="#d8d2b4">96.7%</text><text x="298" y="252" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="11.5" fill="#8a8f72">peak inlier ratio</text>
+<rect x="28" y="268" width="71" height="22" fill="#2e3519" stroke="#6b7a3a" stroke-width="0.8"/><text x="64" y="283" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="11.5" fill="#d8d2b4">PyTorch</text><rect x="107" y="268" width="48" height="22" fill="#2e3519" stroke="#6b7a3a" stroke-width="0.8"/><text x="131" y="283" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="11.5" fill="#d8d2b4">CUDA</text><rect x="164" y="268" width="41" height="22" fill="#2e3519" stroke="#6b7a3a" stroke-width="0.8"/><text x="184" y="283" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="11.5" fill="#d8d2b4">FPN</text><rect x="212" y="268" width="86" height="22" fill="#2e3519" stroke="#6b7a3a" stroke-width="0.8"/><text x="256" y="283" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="11.5" fill="#d8d2b4">PDS4/GDAL</text><rect x="307" y="268" width="71" height="22" fill="#2e3519" stroke="#6b7a3a" stroke-width="0.8"/><text x="342" y="283" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="11.5" fill="#d8d2b4">FastAPI</text>
+<g stroke="#6b7a3a" stroke-width="1" fill="none" opacity="0.7">
+<path d="M8 24 V12 H20"/><path d="M565 12 H577 V24"/>
+<path d="M8 292 V304 H20"/><path d="M565 304 H577 V292"/></g>
+</g><g>
+<rect x="615" y="0" width="585" height="312" fill="#10150c" stroke="#6b7a3a" stroke-width="1"/>
+<rect x="615" y="0" width="585" height="4" fill="#7cff6b" opacity="0.85"/>
+<rect x="615" y="0" width="585" height="312" fill="url(#grid)"/>
+<text x="643" y="42" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12" fill="#8a8f72" letter-spacing="3">OP-02</text>
+<rect x="1084" y="26" width="88" height="24" fill="none" stroke="#7cff6b" stroke-width="1.2"/>
+<circle cx="1097" cy="38" r="3.5" fill="#7cff6b" filter="url(#glow)"><animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/></circle>
+<text x="1108" y="43" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-weight="700" font-size="12" fill="#7cff6b" letter-spacing="2">ACTIVE</text>
+<text x="641" y="84" font-family="'Bahnschrift','Barlow Condensed','Roboto Condensed','Arial Narrow','Segoe UI',Arial,sans-serif" font-weight="700" font-size="34" fill="#d8d2b4" letter-spacing="3">MOONX</text>
+<text x="643" y="108" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" fill="#ffb000">Sub-pixel lunar co-registration engine</text>
+<text x="643" y="136" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="11" fill="#8a8f72" letter-spacing="3">OBJECTIVE</text>
+<text x="643" y="157" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#b9b49a">Register Chandrayaan-2 OHRC imagery across ascending and</text>
+<text x="643" y="177" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#b9b49a">descending passes, directly on native PDS4 arrays.</text>
+<line x1="643" y1="192" x2="1172" y2="192" stroke="#6b7a3a" stroke-width="0.6" stroke-dasharray="2 4" opacity="0.8"/>
+<text x="643" y="232" font-family="'Bahnschrift','Barlow Condensed','Roboto Condensed','Arial Narrow','Segoe UI',Arial,sans-serif" font-weight="700" font-size="34" fill="#d8d2b4">0.0759 m</text><text x="643" y="252" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="11.5" fill="#8a8f72">geodetic precision</text><text x="913" y="232" font-family="'Bahnschrift','Barlow Condensed','Roboto Condensed','Arial Narrow','Segoe UI',Arial,sans-serif" font-weight="700" font-size="34" fill="#d8d2b4">0.25 m/px</text><text x="913" y="252" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="11.5" fill="#8a8f72">OHRC native resolution</text>
+<rect x="643" y="268" width="64" height="22" fill="#2e3519" stroke="#6b7a3a" stroke-width="0.8"/><text x="675" y="283" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="11.5" fill="#d8d2b4">Python</text><rect x="715" y="268" width="71" height="22" fill="#2e3519" stroke="#6b7a3a" stroke-width="0.8"/><text x="750" y="283" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="11.5" fill="#d8d2b4">PyTorch</text><rect x="794" y="268" width="64" height="22" fill="#2e3519" stroke="#6b7a3a" stroke-width="0.8"/><text x="826" y="283" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="11.5" fill="#d8d2b4">OpenCV</text><rect x="865" y="268" width="48" height="22" fill="#2e3519" stroke="#6b7a3a" stroke-width="0.8"/><text x="890" y="283" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="11.5" fill="#d8d2b4">PDS4</text>
+<g stroke="#6b7a3a" stroke-width="1" fill="none" opacity="0.7">
+<path d="M623 24 V12 H635"/><path d="M1180 12 H1192 V24"/>
+<path d="M623 292 V304 H635"/><path d="M1180 304 H1192 V292"/></g>
+</g><g>
+<rect x="0" y="342" width="585" height="312" fill="#10150c" stroke="#6b7a3a" stroke-width="1"/>
+<rect x="0" y="342" width="585" height="4" fill="#7cff6b" opacity="0.85"/>
+<rect x="0" y="342" width="585" height="312" fill="url(#grid)"/>
+<text x="28" y="384" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12" fill="#8a8f72" letter-spacing="3">OP-03</text>
+<rect x="451" y="368" width="106" height="24" fill="none" stroke="#7cff6b" stroke-width="1.2"/>
+<circle cx="464" cy="380" r="3.5" fill="#7cff6b" filter="url(#glow)"><animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/></circle>
+<text x="475" y="385" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-weight="700" font-size="12" fill="#7cff6b" letter-spacing="2">DEPLOYED</text>
+<text x="26" y="426" font-family="'Bahnschrift','Barlow Condensed','Roboto Condensed','Arial Narrow','Segoe UI',Arial,sans-serif" font-weight="700" font-size="34" fill="#d8d2b4" letter-spacing="3">CHOTIVAANI</text>
+<text x="28" y="450" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" fill="#ffb000">On-device wake-word &amp; speaker verification · ESP32</text>
+<text x="28" y="478" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="11" fill="#8a8f72" letter-spacing="3">OBJECTIVE</text>
+<text x="28" y="499" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#b9b49a">Fully offline keyword spotting with 3-shot enrolment,</text>
+<text x="28" y="519" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#b9b49a">C++ FFT front-end and silence gating on a microcontroller.</text>
+<line x1="28" y1="534" x2="557" y2="534" stroke="#6b7a3a" stroke-width="0.6" stroke-dasharray="2 4" opacity="0.8"/>
+<text x="28" y="574" font-family="'Bahnschrift','Barlow Condensed','Roboto Condensed','Arial Narrow','Segoe UI',Arial,sans-serif" font-weight="700" font-size="34" fill="#d8d2b4">94.8%</text><text x="28" y="594" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="11.5" fill="#8a8f72">keyword accuracy (Speech Commands)</text><text x="298" y="574" font-family="'Bahnschrift','Barlow Condensed','Roboto Condensed','Arial Narrow','Segoe UI',Arial,sans-serif" font-weight="700" font-size="34" fill="#d8d2b4">67.5 KB</text><text x="298" y="594" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="11.5" fill="#8a8f72">INT8 TAC-Net model</text>
+<rect x="28" y="610" width="94" height="22" fill="#2e3519" stroke="#6b7a3a" stroke-width="0.8"/><text x="75" y="625" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="11.5" fill="#d8d2b4">TensorFlow</text><rect x="130" y="610" width="109" height="22" fill="#2e3519" stroke="#6b7a3a" stroke-width="0.8"/><text x="185" y="625" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="11.5" fill="#d8d2b4">TFLite Micro</text><rect x="247" y="610" width="41" height="22" fill="#2e3519" stroke="#6b7a3a" stroke-width="0.8"/><text x="268" y="625" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="11.5" fill="#d8d2b4">C++</text><rect x="296" y="610" width="79" height="22" fill="#2e3519" stroke="#6b7a3a" stroke-width="0.8"/><text x="335" y="625" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="11.5" fill="#d8d2b4">FreeRTOS</text>
+<g stroke="#6b7a3a" stroke-width="1" fill="none" opacity="0.7">
+<path d="M8 366 V354 H20"/><path d="M565 354 H577 V366"/>
+<path d="M8 634 V646 H20"/><path d="M565 646 H577 V634"/></g>
+</g><g>
+<rect x="615" y="342" width="585" height="312" fill="#10150c" stroke="#6b7a3a" stroke-width="1"/>
+<rect x="615" y="342" width="585" height="4" fill="#ffb000" opacity="0.85"/>
+<rect x="615" y="342" width="585" height="312" fill="url(#grid)"/>
+<text x="643" y="384" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12" fill="#8a8f72" letter-spacing="3">OP-04</text>
+<rect x="1066" y="368" width="106" height="24" fill="none" stroke="#ffb000" stroke-width="1.2"/>
+<circle cx="1079" cy="380" r="3.5" fill="#ffb000" filter="url(#glow)"><animate attributeName="opacity" values="1;0.25;1" dur="0s" repeatCount="indefinite"/></circle>
+<text x="1090" y="385" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-weight="700" font-size="12" fill="#ffb000" letter-spacing="2">COMPLETE</text>
+<text x="641" y="426" font-family="'Bahnschrift','Barlow Condensed','Roboto Condensed','Arial Narrow','Segoe UI',Arial,sans-serif" font-weight="700" font-size="34" fill="#d8d2b4" letter-spacing="3">BEYOND TEMPLATES</text>
+<text x="643" y="450" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" fill="#ffb000">Context-aware LLM email assistant</text>
+<text x="643" y="478" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="11" fill="#8a8f72" letter-spacing="3">OBJECTIVE</text>
+<text x="643" y="499" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#b9b49a">Replace static support templates with context-aware</text>
+<text x="643" y="519" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#b9b49a">replies generated by Gemini and Hugging Face models.</text>
+<line x1="643" y1="534" x2="1172" y2="534" stroke="#6b7a3a" stroke-width="0.6" stroke-dasharray="2 4" opacity="0.8"/>
+<text x="643" y="574" font-family="'Bahnschrift','Barlow Condensed','Roboto Condensed','Arial Narrow','Segoe UI',Arial,sans-serif" font-weight="700" font-size="34" fill="#d8d2b4">Gemini</text><text x="643" y="594" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="11.5" fill="#8a8f72">LLM backbone + HF Transformers</text><text x="913" y="574" font-family="'Bahnschrift','Barlow Condensed','Roboto Condensed','Arial Narrow','Segoe UI',Arial,sans-serif" font-weight="700" font-size="34" fill="#d8d2b4">3-tier</text><text x="913" y="594" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="11.5" fill="#8a8f72">Python · MySQL · Streamlit</text>
+<rect x="643" y="610" width="64" height="22" fill="#2e3519" stroke="#6b7a3a" stroke-width="0.8"/><text x="675" y="625" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="11.5" fill="#d8d2b4">Gemini</text><rect x="715" y="610" width="109" height="22" fill="#2e3519" stroke="#6b7a3a" stroke-width="0.8"/><text x="769" y="625" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="11.5" fill="#d8d2b4">Hugging Face</text><rect x="832" y="610" width="56" height="22" fill="#2e3519" stroke="#6b7a3a" stroke-width="0.8"/><text x="860" y="625" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="11.5" fill="#d8d2b4">MySQL</text><rect x="896" y="610" width="86" height="22" fill="#2e3519" stroke="#6b7a3a" stroke-width="0.8"/><text x="939" y="625" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="11.5" fill="#d8d2b4">Streamlit</text>
+<g stroke="#6b7a3a" stroke-width="1" fill="none" opacity="0.7">
+<path d="M623 366 V354 H635"/><path d="M1180 354 H1192 V366"/>
+<path d="M623 634 V646 H635"/><path d="M1180 646 H1192 V634"/></g>
+</g>
+</svg>
