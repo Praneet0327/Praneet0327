@@ -7,7 +7,7 @@
 <rect width="1200" height="330" rx="6" fill="url(#grid)"/>
 <rect x="0.75" y="0.75" width="1198.5" height="328.5" rx="6" fill="none" stroke="#6b7a3a" stroke-width="1.5"/>
 <text x="30" y="36" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-weight="700" font-size="14" fill="#ffb000" letter-spacing="4">CONTRIBUTION STRIKE</text>
-<text x="300" y="36" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12" fill="#8a8f72" letter-spacing="2">13 TARGETS · 26 CONTRIBUTIONS · LAST 12 MONTHS</text>
+<text x="300" y="36" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12" fill="#8a8f72" letter-spacing="2">13 TARGETS · 28 CONTRIBUTIONS · LAST 12 MONTHS</text>
 <text x="125" y="68" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="10.5" fill="#8a8f72">DEC</text>
 <text x="197" y="68" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="10.5" fill="#8a8f72">JAN</text>
 <text x="269" y="68" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="10.5" fill="#8a8f72">FEB</text>
@@ -125,6 +125,7 @@
 <rect x="1007" y="96" width="14" height="14" rx="2" fill="#161c10"/>
 <rect x="1025" y="96" width="14" height="14" rx="2" fill="#161c10"/>
 <rect x="1043" y="96" width="14" height="14" rx="2" fill="#161c10"/>
+<rect x="1061" y="96" width="14" height="14" rx="2" fill="#161c10"/>
 <rect x="125" y="114" width="14" height="14" rx="2" fill="#161c10"/>
 <rect x="143" y="114" width="14" height="14" rx="2" fill="#161c10"/>
 <rect x="161" y="114" width="14" height="14" rx="2" fill="#161c10"/>
